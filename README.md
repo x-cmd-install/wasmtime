@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,940 · **Forks**: 1,969 · **Open issues**: 3,893 · **Contributors**: 803
+- **Stars**: 18,946 · **Forks**: 1,970 · **Open issues**: 3,896 · **Contributors**: 803
 
 ## Totals (cumulative)
 
-- **Releases**: 247 · **Merged PRs**: 10635 · **Open PRs**: 102 · **Closed issues**: 3126 · **Open issues**: 767 · **Commits**: 17908
+- **Releases**: 247 · **Merged PRs**: 10635 · **Open PRs**: 103 · **Closed issues**: 3127 · **Open issues**: 769 · **Commits**: 17908
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 15 | 253 | 31 | 56 | 44 | 250 |
-| last60d | 2026-10-06 | 26 | 643 | 50 | 147 | 63 | 610 |
-| 90d | 2026-09-06 | 36 | 858 | 54 | 208 | 74 | 790 |
-| last180d | 2026-06-08 | 59 | 1345 | 61 | 331 | 108 | 1227 |
-| 360d | 2025-12-10 | 92 | 2387 | 72 | 564 | 167 | 2225 |
-| last720d | 2024-12-15 | 99 | 4058 | 76 | 995 | 276 | 3681 |
+| 30d | 2026-11-06 | 14 | 242 | 30 | 55 | 46 | 208 |
+| last60d | 2026-10-07 | 26 | 633 | 50 | 147 | 65 | 518 |
+| 90d | 2026-09-07 | 36 | 856 | 55 | 206 | 76 | 771 |
+| last180d | 2026-06-09 | 59 | 1336 | 62 | 332 | 110 | 1185 |
+| 360d | 2025-12-11 | 92 | 2386 | 73 | 562 | 167 | 2215 |
+| last720d | 2024-12-16 | 99 | 4053 | 77 | 995 | 278 | 3680 |
 
 ## Release assets
 
@@ -108,6 +108,23 @@ Lowest-scoring checks:
 | [wasmtime-v48.0.11-x86_64-windows.msi](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.msi) | 12.1 MiB | `native/win/x64` |
 | [wasmtime-v48.0.11-x86_64-windows.zip](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.zip) | 12.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **78** distros on [repology.org](https://repology.org/project/wasmtime). **3** are ✅ on the latest upstream release, **58** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `36.0.23` | ⚠️ outdated |
+| Debian 14 | `36.0.23` | ⚠️ outdated |
+| Debian 13 | `26.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `36.0.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `16.0.0` | ⚠️ outdated |
+| Arch | `51.0.0` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `51.0.0` | ⚠️ outdated |
+| Void | `0.25.0` | ⚠️ outdated |
+| Alpine edge | `50.0.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wasmtime` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +134,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:48:42Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:25:42Z._
