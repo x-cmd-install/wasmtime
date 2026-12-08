@@ -14,15 +14,15 @@ x install wasmtime
 
 ## Code insight
 
-Total: **806,455** lines of code across **5622** files in the top 5 languages.
+Total: **802,856** lines of code across **5581** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 645,458 | 39,515 | 69,573 | 2156 |
-| WebAssembly | 125,705 | 144,783 | 12,051 | 3232 |
-| Toml | 11,100 | 433 | 1,924 | 109 |
+| Rust | 641,944 | 39,356 | 69,162 | 2118 |
+| WebAssembly | 125,737 | 144,976 | 12,061 | 3235 |
+| Toml | 10,971 | 406 | 1,898 | 103 |
 | CppHeader | 6,063 | 2,498 | 1,699 | 64 |
-| Cpp | 5,405 | 311 | 1,003 | 61 |
+| Cpp | 5,430 | 311 | 1,006 | 61 |
 
 ## OpenSSF Scorecard
 
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v52.0.0-rc.1` (2026-12-04)
-- **Last commit**: 2026-12-05
+- **Latest**: `dev` (2026-12-04)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 18,946 · **Forks**: 1,970 · **Open issues**: 3,896 · **Contributors**: 803
+- **Stars**: 18,960 · **Forks**: 1,975 · **Open issues**: 3,906 · **Contributors**: 806
 
 ## Totals (cumulative)
 
-- **Releases**: 247 · **Merged PRs**: 10635 · **Open PRs**: 103 · **Closed issues**: 3127 · **Open issues**: 769 · **Commits**: 17908
+- **Releases**: 247 · **Merged PRs**: 10660 · **Open PRs**: 97 · **Closed issues**: 3137 · **Open issues**: 769 · **Commits**: 17929
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 14 | 242 | 30 | 55 | 46 | 208 |
-| last60d | 2026-10-07 | 26 | 633 | 50 | 147 | 65 | 518 |
-| 90d | 2026-09-07 | 36 | 856 | 55 | 206 | 76 | 771 |
-| last180d | 2026-06-09 | 59 | 1336 | 62 | 332 | 110 | 1185 |
-| 360d | 2025-12-11 | 92 | 2386 | 73 | 562 | 167 | 2215 |
-| last720d | 2024-12-16 | 99 | 4053 | 77 | 995 | 278 | 3680 |
+| 30d | 2026-11-08 | 14 | 262 | 29 | 58 | 50 | 229 |
+| last60d | 2026-10-09 | 26 | 632 | 49 | 153 | 66 | 539 |
+| 90d | 2026-09-09 | 36 | 870 | 56 | 214 | 77 | 792 |
+| last180d | 2026-06-11 | 59 | 1352 | 63 | 340 | 110 | 1206 |
+| 360d | 2025-12-13 | 92 | 2407 | 73 | 570 | 168 | 2236 |
+| last720d | 2024-12-18 | 99 | 4058 | 77 | 1001 | 277 | 3686 |
 
 ## Release assets
 
@@ -108,23 +108,6 @@ Lowest-scoring checks:
 | [wasmtime-v48.0.11-x86_64-windows.msi](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.msi) | 12.1 MiB | `native/win/x64` |
 | [wasmtime-v48.0.11-x86_64-windows.zip](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.zip) | 12.4 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **78** distros on [repology.org](https://repology.org/project/wasmtime). **3** are ✅ on the latest upstream release, **58** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `36.0.23` | ⚠️ outdated |
-| Debian 14 | `36.0.23` | ⚠️ outdated |
-| Debian 13 | `26.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `36.0.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `16.0.0` | ⚠️ outdated |
-| Arch | `51.0.0` | ⚠️ outdated |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `51.0.0` | ⚠️ outdated |
-| Void | `0.25.0` | ⚠️ outdated |
-| Alpine edge | `50.0.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wasmtime` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -134,4 +117,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:25:42Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:13:34Z._
