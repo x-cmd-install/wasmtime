@@ -14,13 +14,13 @@ x install wasmtime
 
 ## Code insight
 
-Total: **802,856** lines of code across **5581** files in the top 5 languages.
+Total: **807,326** lines of code across **5593** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 641,944 | 39,356 | 69,162 | 2118 |
-| WebAssembly | 125,737 | 144,976 | 12,061 | 3235 |
-| Toml | 10,971 | 406 | 1,898 | 103 |
+| Rust | 646,064 | 39,559 | 69,548 | 2127 |
+| WebAssembly | 126,086 | 145,025 | 12,087 | 3238 |
+| Toml | 10,972 | 407 | 1,898 | 103 |
 | CppHeader | 6,063 | 2,498 | 1,699 | 64 |
 | Cpp | 5,430 | 311 | 1,006 | 61 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `dev` (2026-12-04)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 18,960 · **Forks**: 1,975 · **Open issues**: 3,906 · **Contributors**: 806
+- **Stars**: 18,963 · **Forks**: 1,978 · **Open issues**: 3,906 · **Contributors**: 806
 
 ## Totals (cumulative)
 
-- **Releases**: 247 · **Merged PRs**: 10660 · **Open PRs**: 97 · **Closed issues**: 3137 · **Open issues**: 769 · **Commits**: 17929
+- **Releases**: 247 · **Merged PRs**: 10674 · **Open PRs**: 90 · **Closed issues**: 3138 · **Open issues**: 768 · **Commits**: 17941
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 14 | 262 | 29 | 58 | 50 | 229 |
-| last60d | 2026-10-09 | 26 | 632 | 49 | 153 | 66 | 539 |
-| 90d | 2026-09-09 | 36 | 870 | 56 | 214 | 77 | 792 |
-| last180d | 2026-06-11 | 59 | 1352 | 63 | 340 | 110 | 1206 |
-| 360d | 2025-12-13 | 92 | 2407 | 73 | 570 | 168 | 2236 |
-| last720d | 2024-12-18 | 99 | 4058 | 77 | 1001 | 277 | 3686 |
+| 30d | 2026-11-09 | 14 | 271 | 22 | 55 | 49 | 242 |
+| last60d | 2026-10-10 | 26 | 637 | 42 | 154 | 65 | 552 |
+| 90d | 2026-09-10 | 36 | 877 | 49 | 213 | 76 | 805 |
+| last180d | 2026-06-12 | 59 | 1354 | 56 | 340 | 109 | 1219 |
+| 360d | 2025-12-14 | 92 | 2421 | 66 | 571 | 167 | 2249 |
+| last720d | 2024-12-19 | 99 | 4062 | 70 | 1001 | 275 | 3688 |
 
 ## Release assets
 
@@ -108,6 +108,23 @@ Lowest-scoring checks:
 | [wasmtime-v48.0.11-x86_64-windows.msi](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.msi) | 12.1 MiB | `native/win/x64` |
 | [wasmtime-v48.0.11-x86_64-windows.zip](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.zip) | 12.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **78** distros on [repology.org](https://repology.org/project/wasmtime). **15** are ✅ on the latest upstream release, **47** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `36.0.23` | ⚠️ outdated |
+| Debian 14 | `36.0.23` | ⚠️ outdated |
+| Debian 13 | `26.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `36.0.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `16.0.0` | ⚠️ outdated |
+| Arch | `51.0.1` | ✅ latest |
+| Homebrew | `51.0.1` | ✅ latest |
+| Nix unstable | `51.0.0` | ⚠️ outdated |
+| Void | `0.25.0` | ⚠️ outdated |
+| Alpine edge | `50.0.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wasmtime` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +134,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:13:34Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:25:23Z._

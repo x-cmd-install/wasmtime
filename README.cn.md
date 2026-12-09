@@ -14,13 +14,13 @@ x install wasmtime
 
 ## 代码洞察
 
-合计: **802,856** 行代码（覆盖前 5 种语言、共 **5581** 个文件）。
+合计: **807,326** 行代码（覆盖前 5 种语言、共 **5593** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 641,944 | 39,356 | 69,162 | 2118 |
-| WebAssembly | 125,737 | 144,976 | 12,061 | 3235 |
-| Toml | 10,971 | 406 | 1,898 | 103 |
+| Rust | 646,064 | 39,559 | 69,548 | 2127 |
+| WebAssembly | 126,086 | 145,025 | 12,087 | 3238 |
+| Toml | 10,972 | 407 | 1,898 | 103 |
 | CppHeader | 6,063 | 2,498 | 1,699 | 64 |
 | Cpp | 5,430 | 311 | 1,006 | 61 |
 
@@ -43,27 +43,27 @@ x install wasmtime
 ## 发布
 
 - **最新版本**: `dev` (2026-12-04)
-- **最近提交**: 2026-12-08
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 38 个
 
 ## 流行度
 
-- **Star**: 18,960 · **Fork**: 1,975 · **开放 issue**: 3,906 · **贡献者**: 806
+- **Star**: 18,963 · **Fork**: 1,978 · **开放 issue**: 3,906 · **贡献者**: 806
 
 ## 累计统计
 
-- **发布数**: 247 · **已合并 PR**: 10660 · **开放 PR**: 97 · **已关闭 issue**: 3137 · **开放 issue**: 769 · **提交数**: 17929
+- **发布数**: 247 · **已合并 PR**: 10674 · **开放 PR**: 90 · **已关闭 issue**: 3138 · **开放 issue**: 768 · **提交数**: 17941
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 14 | 262 | 29 | 58 | 50 | 229 |
-| last60d | 2026-10-09 | 26 | 632 | 49 | 153 | 66 | 539 |
-| 90d | 2026-09-09 | 36 | 870 | 56 | 214 | 77 | 792 |
-| last180d | 2026-06-11 | 59 | 1352 | 63 | 340 | 110 | 1206 |
-| 360d | 2025-12-13 | 92 | 2407 | 73 | 570 | 168 | 2236 |
-| last720d | 2024-12-18 | 99 | 4058 | 77 | 1001 | 277 | 3686 |
+| 30d | 2026-11-09 | 14 | 271 | 22 | 55 | 49 | 242 |
+| last60d | 2026-10-10 | 26 | 637 | 42 | 154 | 65 | 552 |
+| 90d | 2026-09-10 | 36 | 877 | 49 | 213 | 76 | 805 |
+| last180d | 2026-06-12 | 59 | 1354 | 56 | 340 | 109 | 1219 |
+| 360d | 2025-12-14 | 92 | 2421 | 66 | 571 | 167 | 2249 |
+| last720d | 2024-12-19 | 99 | 4062 | 70 | 1001 | 275 | 3688 |
 
 ## Release 资产
 
@@ -108,6 +108,23 @@ x install wasmtime
 | [wasmtime-v48.0.11-x86_64-windows.msi](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.msi) | 12.1 MiB | `native/win/x64` |
 | [wasmtime-v48.0.11-x86_64-windows.zip](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.zip) | 12.4 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/wasmtime) 上共有 **78** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**47** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `36.0.23` | ⚠️ outdated |
+| Debian 14 | `36.0.23` | ⚠️ outdated |
+| Debian 13 | `26.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `36.0.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `16.0.0` | ⚠️ outdated |
+| Arch | `51.0.1` | ✅ latest |
+| Homebrew | `51.0.1` | ✅ latest |
+| Nix unstable | `51.0.0` | ⚠️ outdated |
+| Void | `0.25.0` | ⚠️ outdated |
+| Alpine edge | `50.0.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 wasmtime 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `wasmtime` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -117,4 +134,4 @@ wasmtime 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T12:13:36Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:25:25Z._
