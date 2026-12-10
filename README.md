@@ -14,15 +14,15 @@ x install wasmtime
 
 ## Code insight
 
-Total: **807,326** lines of code across **5593** files in the top 5 languages.
+Total: **807,953** lines of code across **5597** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 646,064 | 39,559 | 69,548 | 2127 |
-| WebAssembly | 126,086 | 145,025 | 12,087 | 3238 |
-| Toml | 10,972 | 407 | 1,898 | 103 |
-| CppHeader | 6,063 | 2,498 | 1,699 | 64 |
-| Cpp | 5,430 | 311 | 1,006 | 61 |
+| Rust | 646,524 | 39,614 | 69,601 | 2130 |
+| WebAssembly | 126,172 | 145,038 | 12,096 | 3239 |
+| Toml | 10,975 | 407 | 1,888 | 103 |
+| CppHeader | 6,074 | 2,510 | 1,700 | 64 |
+| Cpp | 5,492 | 314 | 1,014 | 61 |
 
 ## OpenSSF Scorecard
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,963 · **Forks**: 1,978 · **Open issues**: 3,906 · **Contributors**: 806
+- **Stars**: 18,968 · **Forks**: 1,979 · **Open issues**: 3,909 · **Contributors**: 808
 
 ## Totals (cumulative)
 
-- **Releases**: 247 · **Merged PRs**: 10674 · **Open PRs**: 90 · **Closed issues**: 3138 · **Open issues**: 768 · **Commits**: 17941
+- **Releases**: 247 · **Merged PRs**: 10686 · **Open PRs**: 91 · **Closed issues**: 3140 · **Open issues**: 769 · **Commits**: 17953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 14 | 271 | 22 | 55 | 49 | 242 |
-| last60d | 2026-10-10 | 26 | 637 | 42 | 154 | 65 | 552 |
-| 90d | 2026-09-10 | 36 | 877 | 49 | 213 | 76 | 805 |
-| last180d | 2026-06-12 | 59 | 1354 | 56 | 340 | 109 | 1219 |
-| 360d | 2025-12-14 | 92 | 2421 | 66 | 571 | 167 | 2249 |
-| last720d | 2024-12-19 | 99 | 4062 | 70 | 1001 | 275 | 3688 |
+| 30d | 2026-11-10 | 14 | 273 | 24 | 53 | 51 | 255 |
+| last60d | 2026-10-11 | 26 | 643 | 43 | 155 | 66 | 565 |
+| 90d | 2026-09-11 | 34 | 886 | 50 | 211 | 78 | 818 |
+| last180d | 2026-06-13 | 59 | 1359 | 57 | 341 | 111 | 1232 |
+| 360d | 2025-12-15 | 92 | 2432 | 67 | 570 | 169 | 2262 |
+| last720d | 2024-12-20 | 99 | 4063 | 71 | 1001 | 276 | 3693 |
 
 ## Release assets
 
@@ -108,23 +108,6 @@ Lowest-scoring checks:
 | [wasmtime-v48.0.11-x86_64-windows.msi](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.msi) | 12.1 MiB | `native/win/x64` |
 | [wasmtime-v48.0.11-x86_64-windows.zip](https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.zip) | 12.4 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **78** distros on [repology.org](https://repology.org/project/wasmtime). **15** are ✅ on the latest upstream release, **47** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `36.0.23` | ⚠️ outdated |
-| Debian 14 | `36.0.23` | ⚠️ outdated |
-| Debian 13 | `26.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `36.0.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `16.0.0` | ⚠️ outdated |
-| Arch | `51.0.1` | ✅ latest |
-| Homebrew | `51.0.1` | ✅ latest |
-| Nix unstable | `51.0.0` | ⚠️ outdated |
-| Void | `0.25.0` | ⚠️ outdated |
-| Alpine edge | `50.0.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wasmtime` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -134,4 +117,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:25:23Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:39:41Z._
