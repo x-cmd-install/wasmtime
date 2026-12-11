@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 51828,
       "digest": "sha256:31531895449321cf479203fd573bb0414a1266e6886411937c572466fcafa25f",
-      "download_count": 32,
+      "download_count": 42,
       "created_at": "2026-12-04T21:00:21Z",
       "updated_at": "2026-12-04T21:00:21Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasi_snapshot_preview1.command.wasm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17142,
       "digest": "sha256:53e82c6c6481fb04ae3e0945efc4aa1afda08182de59e450db35fcc1ac5cfb88",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-04T21:00:20Z",
       "updated_at": "2026-12-04T21:00:21Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasi_snapshot_preview1.proxy.wasm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 51634,
       "digest": "sha256:cbbe92cd61fda5b999e46ebbf243d6525a31b8d980afa953bd8391c13bba52ca",
-      "download_count": 132,
+      "download_count": 167,
       "created_at": "2026-12-04T21:00:21Z",
       "updated_at": "2026-12-04T21:00:21Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasi_snapshot_preview1.reactor.wasm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 12099,
       "digest": "sha256:79be66ac8d73674f80b926836133b992e360abb5d376c2650e9505ed3901a55b",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-04T21:00:21Z",
       "updated_at": "2026-12-04T21:00:21Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-platform.h"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 13516728,
       "digest": "sha256:9a4c448df89c6c33d3225d85e544c2f427b9fe49c92fcaf2434b262d1eb08b8c",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-04T21:00:20Z",
       "updated_at": "2026-12-04T21:00:22Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-android-c-api.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10422496,
       "digest": "sha256:fc247a40e98f30decbfb22ccbe2316acc51133a590e66d941260996973826512",
-      "download_count": 9,
+      "download_count": 14,
       "created_at": "2026-12-04T21:00:21Z",
       "updated_at": "2026-12-04T21:00:22Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-android.tar.xz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 13649896,
       "digest": "sha256:38131da38244a637381e984a5423272f0049a89c0153cfd5e13ceee057d017b4",
-      "download_count": 180,
+      "download_count": 203,
       "created_at": "2026-12-04T21:00:21Z",
       "updated_at": "2026-12-04T21:00:22Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-linux-c-api.tar.xz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10774908,
       "digest": "sha256:b849d6f371f4affed3e2ad81183dfa0ce15db71e6fdf5f1c0c65f46cd0854ec7",
-      "download_count": 247,
+      "download_count": 286,
       "created_at": "2026-12-04T21:00:21Z",
       "updated_at": "2026-12-04T21:00:22Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-linux.tar.xz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 13033660,
       "digest": "sha256:b9136e7a23ba1755546630808ebee3a23492f27acfdf9eb0630a582738bcede4",
-      "download_count": 810,
+      "download_count": 835,
       "created_at": "2026-12-04T21:00:21Z",
       "updated_at": "2026-12-04T21:00:22Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-macos-c-api.tar.xz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 9415936,
       "digest": "sha256:1fe542a81cdcd4e5fb48304142c04fede010d18e5a337111c6ba30594f477f18",
-      "download_count": 364,
+      "download_count": 451,
       "created_at": "2026-12-04T21:00:22Z",
       "updated_at": "2026-12-04T21:00:23Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-macos.tar.xz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 13858584,
       "digest": "sha256:62f4015a8e9761e8b0658ae01e2f57f2fd9b7dc6c797da01009936271d5ccd95",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-04T21:00:22Z",
       "updated_at": "2026-12-04T21:00:24Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-musl-c-api.tar.xz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 10864764,
       "digest": "sha256:b39ce8204dc669869597de9eb5de581e2b3cf783bfde909a43d5e8aca375841c",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-04T21:00:22Z",
       "updated_at": "2026-12-04T21:00:23Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-musl.tar.xz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 26064676,
       "digest": "sha256:69a49641f11a9df159439e337b55ad152160ba7d75212a7bdb99cb16268d4091",
-      "download_count": 80,
+      "download_count": 83,
       "created_at": "2026-12-04T21:00:23Z",
       "updated_at": "2026-12-04T21:00:24Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-windows-c-api.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 11907942,
       "digest": "sha256:245617b9fab35501766927be6397fc1d47485c836d5477e9b546f7bb3dad5033",
-      "download_count": 42,
+      "download_count": 48,
       "created_at": "2026-12-04T21:00:23Z",
       "updated_at": "2026-12-04T21:00:24Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-aarch64-windows.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 14186136,
       "digest": "sha256:ec7d0ae65e414fda172023abe08f936843cdd7c082a9b7b78215ba0131584e35",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-04T21:00:23Z",
       "updated_at": "2026-12-04T21:00:24Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-armv7-linux-c-api.tar.xz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 10961904,
       "digest": "sha256:c05dbf7bb13f75f3cf06b62a10d70662234ae0b80503a554663d834fd0ade1f5",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-04T21:00:23Z",
       "updated_at": "2026-12-04T21:00:24Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-armv7-linux.tar.xz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 16014428,
       "digest": "sha256:55961536ac05d394d08b5ec99226d14d4eaf2708670ba9cd45c7bf4549402e1e",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-04T21:00:24Z",
       "updated_at": "2026-12-04T21:00:25Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-i686-linux-c-api.tar.xz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 12043228,
       "digest": "sha256:2bfee69b9f6b9d197fdb4eb8281205aebaa51be7bb326f3e0ecf17492abd2ea0",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-04T21:00:24Z",
       "updated_at": "2026-12-04T21:00:25Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-i686-linux.tar.xz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 25113032,
       "digest": "sha256:57a072c365ce64a13fac6c85ffa2ebdd5f0842c58903d2268c4e1325d706669a",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-04T21:00:24Z",
       "updated_at": "2026-12-04T21:00:26Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-i686-windows-c-api.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 12323656,
       "digest": "sha256:07bc538638d59352dc57db8517539fedd32f214ec3243a0c8dbd3cb7449c1b3a",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-04T21:00:25Z",
       "updated_at": "2026-12-04T21:00:27Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-i686-windows.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 17477204,
       "digest": "sha256:e7f905eb900942f995a30ce0a02ab00ea5819e46dcdde93f002f18d724537d6c",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-04T21:00:25Z",
       "updated_at": "2026-12-04T21:00:26Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-riscv64gc-linux-c-api.tar.xz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 12412940,
       "digest": "sha256:03f923a8e2a32a2afccf4164d268aae550ed62ba131d5e9623ed2edad6a8fdd2",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-04T21:00:25Z",
       "updated_at": "2026-12-04T21:00:26Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-riscv64gc-linux.tar.xz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 14228020,
       "digest": "sha256:ee8a192c0e09d9018a360f6af073278da55fc8acaacc1919579f071666aa4db4",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-04T21:00:26Z",
       "updated_at": "2026-12-04T21:00:26Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-s390x-linux-c-api.tar.xz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 11049280,
       "digest": "sha256:2661122598002ff3ad920e845acc1c1f6146de8fed96a88deca3901f40b390bc",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-04T21:00:26Z",
       "updated_at": "2026-12-04T21:00:27Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-s390x-linux.tar.xz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 201070322,
       "digest": "sha256:92ca6d1ee66cbdffa8c531739e6723642779bc50c54410abb8a6e3e4fb707a8e",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-04T21:00:26Z",
       "updated_at": "2026-12-04T21:00:36Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-src.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 15758728,
       "digest": "sha256:2145086080162d7cf3397a567edcc75d42e57e340aee2f278237b318536fadad",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-04T21:00:26Z",
       "updated_at": "2026-12-04T21:00:27Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-android-c-api.tar.xz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 11393820,
       "digest": "sha256:2a2af5ea5a219793a3c0e5d6fab94cb0d3885360bc9b006d039c932c4e91a696",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-04T21:00:27Z",
       "updated_at": "2026-12-04T21:00:28Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-android.tar.xz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 16157416,
       "digest": "sha256:e19c436df3926a5e7010fd2540e21e6d6d6e4542278bb4e8a332c8020844b8b6",
-      "download_count": 2716,
+      "download_count": 2779,
       "created_at": "2026-12-04T21:00:27Z",
       "updated_at": "2026-12-04T21:00:28Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-linux-c-api.tar.xz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 11524472,
       "digest": "sha256:662d75719d9619feb70f4b365592c195dc9f62adf9707d4c7f10b0feac938192",
-      "download_count": 4729,
+      "download_count": 5704,
       "created_at": "2026-12-04T21:00:28Z",
       "updated_at": "2026-12-04T21:00:29Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-linux.tar.xz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 14848424,
       "digest": "sha256:a8b4282ed019176508a08354e185035ad7c5730919f254c9aa5fecc2f0577cb4",
-      "download_count": 133,
+      "download_count": 145,
       "created_at": "2026-12-04T21:00:28Z",
       "updated_at": "2026-12-04T21:00:29Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-macos-c-api.tar.xz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 10666260,
       "digest": "sha256:6973c3a0e37c70ad83b454f33d257b768bf57604459ecaf106eed01d78efc5c9",
-      "download_count": 36,
+      "download_count": 39,
       "created_at": "2026-12-04T21:00:28Z",
       "updated_at": "2026-12-04T21:00:29Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-macos.tar.xz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 30142343,
       "digest": "sha256:f6cf72cbca961533140062193607f08265bf3ae235779f914197d99409aa0489",
-      "download_count": 15,
+      "download_count": 21,
       "created_at": "2026-12-04T21:00:28Z",
       "updated_at": "2026-12-04T21:00:30Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-mingw-c-api.zip"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 21088278,
       "digest": "sha256:19e89ebdfc68408b3fe902efb4ad1a9d3518f6fe537e480d1ae3408eff02b6d5",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-04T21:00:29Z",
       "updated_at": "2026-12-04T21:00:30Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-mingw.zip"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 16166956,
       "digest": "sha256:68acc7bb41df2d6af4de5136ffdb5c997dadea5b17a11f0adf3aba50639b33fb",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-04T21:00:29Z",
       "updated_at": "2026-12-04T21:00:30Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-musl-c-api.tar.xz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 12074576,
       "digest": "sha256:4f187a6b13e1e755747a86af481c5bf486f3449aeef62603e79ccf4d94357968",
-      "download_count": 20,
+      "download_count": 28,
       "created_at": "2026-12-04T21:00:30Z",
       "updated_at": "2026-12-04T21:00:31Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-musl.tar.xz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 28416163,
       "digest": "sha256:ac85fed2dc7cfed8daab447afc436968e1ac18028a03ae39fd4d33ebd4c4c06d",
-      "download_count": 248,
+      "download_count": 265,
       "created_at": "2026-12-04T21:00:30Z",
       "updated_at": "2026-12-04T21:00:32Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows-c-api.zip"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 12730368,
       "digest": "sha256:aaca171d907d0962fd7dee272655fb4fdbbd33eef02799d903ca4c7078abc389",
-      "download_count": 17,
+      "download_count": 21,
       "created_at": "2026-12-04T21:00:31Z",
       "updated_at": "2026-12-04T21:00:32Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.msi"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 13051954,
       "digest": "sha256:b4bc72cdbf04e8feee4ea0c16f4bd83fc46ce2136b7c77c99a7c6534b771d12a",
-      "download_count": 289,
+      "download_count": 344,
       "created_at": "2026-12-04T21:00:31Z",
       "updated_at": "2026-12-04T21:00:32Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.zip"
