@@ -14,12 +14,12 @@ x install wasmtime
 
 ## Code insight
 
-Total: **811,257** lines of code across **5605** files in the top 5 languages.
+Total: **810,987** lines of code across **5605** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 649,650 | 39,694 | 69,848 | 2137 |
-| WebAssembly | 126,330 | 145,020 | 12,117 | 3240 |
+| Rust | 649,379 | 39,652 | 69,806 | 2137 |
+| WebAssembly | 126,331 | 144,966 | 12,117 | 3240 |
 | Toml | 10,984 | 410 | 1,888 | 103 |
 | CppHeader | 6,073 | 2,512 | 1,700 | 64 |
 | Cpp | 5,499 | 313 | 1,013 | 61 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,978 · **Forks**: 1,988 · **Open issues**: 3,914 · **Contributors**: 809
+- **Stars**: 18,979 · **Forks**: 1,988 · **Open issues**: 3,915 · **Contributors**: 809
 
 ## Totals (cumulative)
 
-- **Releases**: 247 · **Merged PRs**: 10704 · **Open PRs**: 90 · **Closed issues**: 3148 · **Open issues**: 766 · **Commits**: 17971
+- **Releases**: 247 · **Merged PRs**: 10705 · **Open PRs**: 90 · **Closed issues**: 3148 · **Open issues**: 767 · **Commits**: 17972
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 14 | 269 | 24 | 58 | 46 | 273 |
-| last60d | 2026-10-13 | 26 | 623 | 42 | 155 | 61 | 583 |
-| 90d | 2026-09-13 | 34 | 903 | 50 | 217 | 76 | 836 |
-| last180d | 2026-06-15 | 59 | 1355 | 57 | 348 | 108 | 1250 |
-| 360d | 2025-12-17 | 92 | 2447 | 67 | 576 | 163 | 2280 |
-| last720d | 2024-12-22 | 99 | 4078 | 71 | 1009 | 273 | 3698 |
+| 30d | 2026-11-13 | 14 | 258 | 24 | 48 | 45 | 202 |
+| last60d | 2026-10-14 | 26 | 584 | 41 | 153 | 62 | 491 |
+| 90d | 2026-09-14 | 34 | 899 | 50 | 214 | 76 | 817 |
+| last180d | 2026-06-16 | 55 | 1343 | 57 | 347 | 109 | 1205 |
+| 360d | 2025-12-18 | 92 | 2445 | 67 | 575 | 163 | 2257 |
+| last720d | 2024-12-23 | 99 | 4074 | 71 | 1009 | 274 | 3699 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:09:56Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:20:51Z._
