@@ -14,11 +14,11 @@ x install wasmtime
 
 ## Code insight
 
-Total: **826,723** lines of code across **5605** files in the top 5 languages.
+Total: **827,218** lines of code across **5606** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 664,993 | 39,682 | 69,400 | 2135 |
+| Rust | 665,486 | 39,707 | 69,458 | 2136 |
 | WebAssembly | 126,534 | 146,125 | 12,141 | 3245 |
 | Toml | 10,881 | 394 | 1,867 | 100 |
 | CppHeader | 6,073 | 2,512 | 1,700 | 64 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `dev` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 39
 
 ## Popularity
 
-- **Stars**: 19,011 · **Forks**: 2,002 · **Open issues**: 3,925 · **Contributors**: 811
+- **Stars**: 19,011 · **Forks**: 2,005 · **Open issues**: 3,931 · **Contributors**: 811
 
 ## Totals (cumulative)
 
-- **Releases**: 251 · **Merged PRs**: 10740 · **Open PRs**: 90 · **Closed issues**: 3166 · **Open issues**: 759 · **Commits**: 17999
+- **Releases**: 251 · **Merged PRs**: 10750 · **Open PRs**: 93 · **Closed issues**: 3170 · **Open issues**: 761 · **Commits**: 18009
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 14 | 243 | 23 | 48 | 36 | 232 |
-| last60d | 2026-10-19 | 27 | 551 | 39 | 134 | 58 | 521 |
-| 90d | 2026-09-19 | 38 | 915 | 50 | 222 | 70 | 847 |
-| last180d | 2026-06-21 | 59 | 1359 | 56 | 358 | 105 | 1235 |
-| 360d | 2025-12-23 | 95 | 2456 | 67 | 583 | 156 | 2287 |
-| last720d | 2024-12-28 | 99 | 4100 | 71 | 1021 | 269 | 3717 |
+| 30d | 2026-11-19 | 14 | 229 | 28 | 48 | 36 | 242 |
+| last60d | 2026-10-20 | 24 | 551 | 41 | 136 | 61 | 531 |
+| 90d | 2026-09-20 | 38 | 924 | 53 | 225 | 72 | 857 |
+| last180d | 2026-06-22 | 59 | 1360 | 59 | 357 | 107 | 1245 |
+| 360d | 2025-12-24 | 95 | 2465 | 70 | 585 | 159 | 2297 |
+| last720d | 2024-12-29 | 99 | 4108 | 74 | 1025 | 271 | 3726 |
 
 ## Release assets
 
@@ -109,6 +109,23 @@ Lowest-scoring checks:
 | [wasmtime-v51.0.2-x86_64-windows.msi](https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-x86_64-windows.msi) | 12.5 MiB | `native/win/x64` |
 | [wasmtime-v51.0.2-x86_64-windows.zip](https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-x86_64-windows.zip) | 12.0 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **78** distros on [repology.org](https://repology.org/project/wasmtime). **12** are ✅ on the latest upstream release, **50** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `36.0.24` | ⚠️ outdated |
+| Debian 14 | `36.0.23` | ⚠️ outdated |
+| Debian 13 | `26.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `36.0.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `16.0.0` | ⚠️ outdated |
+| Arch | `51.0.2` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `51.0.1` | ⚠️ outdated |
+| Void | `0.25.0` | ⚠️ outdated |
+| Alpine edge | `50.0.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wasmtime` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -118,4 +135,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:15Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:06:16Z._
