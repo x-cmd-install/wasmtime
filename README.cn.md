@@ -14,15 +14,15 @@ x install wasmtime
 
 ## 代码洞察
 
-合计: **826,597** 行代码（覆盖前 5 种语言、共 **5609** 个文件）。
+合计: **827,655** 行代码（覆盖前 5 种语言、共 **5609** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 664,857 | 39,477 | 69,381 | 2139 |
-| WebAssembly | 126,542 | 146,840 | 12,140 | 3245 |
+| Rust | 665,640 | 39,521 | 69,467 | 2139 |
+| WebAssembly | 126,549 | 146,859 | 12,141 | 3245 |
 | Toml | 10,881 | 394 | 1,867 | 100 |
 | CppHeader | 6,073 | 2,512 | 1,700 | 64 |
-| Cpp | 5,499 | 313 | 1,013 | 61 |
+| Cpp | 5,628 | 313 | 1,036 | 61 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,28 +42,28 @@ x install wasmtime
 
 ## 发布
 
-- **最新版本**: `v52.0.0` (2026-12-21)
-- **最近提交**: 2026-12-20
+- **最新版本**: `dev` (2026-12-21)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 39 个
 
 ## 流行度
 
-- **Star**: 19,019 · **Fork**: 2,005 · **开放 issue**: 3,932 · **贡献者**: 811
+- **Star**: 19,029 · **Fork**: 2,008 · **开放 issue**: 3,935 · **贡献者**: 811
 
 ## 累计统计
 
-- **发布数**: 252 · **已合并 PR**: 10757 · **开放 PR**: 98 · **已关闭 issue**: 3174 · **开放 issue**: 758 · **提交数**: 18015
+- **发布数**: 252 · **已合并 PR**: 10763 · **开放 PR**: 98 · **已关闭 issue**: 3177 · **开放 issue**: 758 · **提交数**: 18021
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 10 | 212 | 33 | 48 | 32 | 205 |
-| last60d | 2026-10-22 | 24 | 519 | 46 | 129 | 55 | 450 |
-| 90d | 2026-09-22 | 38 | 919 | 57 | 225 | 69 | 812 |
-| last180d | 2026-06-24 | 59 | 1351 | 64 | 358 | 104 | 1227 |
-| 360d | 2025-12-26 | 96 | 2471 | 75 | 587 | 156 | 2300 |
-| last720d | 2024-12-31 | 99 | 4112 | 79 | 1028 | 268 | 3725 |
+| 30d | 2026-11-22 | 10 | 218 | 33 | 50 | 30 | 211 |
+| last60d | 2026-10-23 | 24 | 513 | 43 | 128 | 56 | 456 |
+| 90d | 2026-09-23 | 38 | 917 | 57 | 227 | 70 | 818 |
+| last180d | 2026-06-25 | 55 | 1355 | 64 | 359 | 105 | 1233 |
+| 360d | 2025-12-27 | 96 | 2476 | 75 | 589 | 157 | 2306 |
+| last720d | 2025-01-01 | 99 | 4118 | 79 | 1030 | 269 | 3729 |
 
 ## Release 资产
 
@@ -109,6 +109,23 @@ x install wasmtime
 | [wasmtime-v52.0.0-x86_64-windows.msi](https://github.com/bytecodealliance/wasmtime/releases/download/v52.0.0/wasmtime-v52.0.0-x86_64-windows.msi) | 12.3 MiB | `native/win/x64` |
 | [wasmtime-v52.0.0-x86_64-windows.zip](https://github.com/bytecodealliance/wasmtime/releases/download/v52.0.0/wasmtime-v52.0.0-x86_64-windows.zip) | 11.8 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/wasmtime) 上共有 **77** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**47** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `36.0.24` | ⚠️ outdated |
+| Debian 14 | `36.0.23` | ⚠️ outdated |
+| Debian 13 | `26.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `36.0.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `16.0.0` | ⚠️ outdated |
+| Arch | `52.0.0` | ✅ latest |
+| Homebrew | `52.0.0` | ✅ latest |
+| Nix unstable | `51.0.1` | ⚠️ outdated |
+| Void | `51.0.2` | ⚠️ outdated |
+| Alpine edge | `50.0.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 wasmtime 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `wasmtime` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -118,4 +135,4 @@ wasmtime 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:30:11Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:40:56Z._
