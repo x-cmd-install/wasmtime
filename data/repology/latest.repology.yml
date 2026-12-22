@@ -130,22 +130,10 @@
   srcname: wasmtime
   binname: wasmtime
   visiblename: wasmtime
-  version: 51.0.2
-  origversion: 51.0.2-1
+  version: 52.0.0
+  origversion: 52.0.0-1
   status: newest
   summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
-  licenses:
-    - Apache-2.0
-- repo: aur
-  srcname: libwasmtime
-  binname: libwasmtime
-  visiblename: libwasmtime
-  version: 50.0.1
-  origversion: 50.0.1-1
-  status: outdated
-  summary: Wasmtime as library with C-bindings
-  maintainers:
-    - sgsaenger@aur
   licenses:
     - Apache-2.0
 - repo: aur
@@ -160,39 +148,24 @@
     - chocobo1@aur
   licenses:
     - Apache
-- repo: homebrew
-  srcname: wasmtime
-  visiblename: wasmtime
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
-- repo: kali_rolling
-  subrepo: main
-  srcname: rust-wasmtime
-  binnames:
-    - librust-cranelift-dev
-  visiblename: rust-wasmtime
-  version: 36.0.23
-  origversion: 36.0.23+dfsg-1
+- repo: aur
+  srcname: libwasmtime
+  binname: libwasmtime
+  visiblename: libwasmtime
+  version: 50.0.1
+  origversion: 50.0.1-1
   status: outdated
+  summary: Wasmtime as library with C-bindings
   maintainers:
-    - dr@jones.dk
-  categories:
-    - misc
+    - sgsaenger@aur
+  licenses:
+    - Apache-2.0
 - repo: crates_io
   srcname: wasmtime
   visiblename: wasmtime
-  version: 51.0.2
+  version: 52.0.0
   origversion: null
   status: newest
-  summary: High-level API to expose the Wasmtime runtime
-- repo: crates_io
-  srcname: wasmtime
-  visiblename: wasmtime
-  version: 52.0.0-rc1
-  origversion: 52.0.0-rc.1
-  status: devel
   summary: High-level API to expose the Wasmtime runtime
 - repo: debian_14
   subrepo: forky/main
@@ -234,43 +207,63 @@
   categories:
     - misc
 - repo: freebsd
-  srcname: www/wasmtime
-  binname: wasmtime
-  visiblename: www/wasmtime
-  version: 51.0.1
-  origversion: 51.0.1_1
-  status: outdated
-  summary: Fast and secure runtime for WebAssembly
-  maintainers:
-    - yuri@freebsd.org
-  categories:
-    - www
-- repo: freebsd
   srcname: devel/libwasmtime
   binname: libwasmtime
   visiblename: devel/libwasmtime
   version: 51.0.1
   origversion: 51.0.1_1
-  status: outdated
+  status: legacy
   summary: Library for fast and secure runtime for WebAssembly
   maintainers:
     - longros@freebsd.org
   categories:
     - devel
+- repo: freebsd
+  srcname: www/wasmtime
+  binname: wasmtime
+  visiblename: www/wasmtime
+  version: 52.0.0
+  origversion: null
+  status: newest
+  summary: Fast and secure runtime for WebAssembly
+  maintainers:
+    - yuri@freebsd.org
+  categories:
+    - www
 - repo: homebrew
   srcname: wasmtime
   visiblename: wasmtime
-  version: 51.0.2
+  version: 52.0.0
   origversion: null
   status: newest
   summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
+- repo: homebrew
+  srcname: wasmtime
+  visiblename: wasmtime
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
+- repo: kali_rolling
+  subrepo: main
+  srcname: rust-wasmtime
+  binnames:
+    - librust-cranelift-dev
+  visiblename: rust-wasmtime
+  version: 36.0.23
+  origversion: 36.0.23+dfsg-1
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - misc
 - repo: macports
   srcname: devel/wasmtime
   binname: wasmtime
   visiblename: wasmtime
-  version: 51.0.1
+  version: 52.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
   maintainers:
     - herbygillot@github
@@ -305,38 +298,38 @@
   srcname: wasmtime
   binname: wasmtime
   visiblename: wasmtime
-  version: 51.0.2
-  origversion: 51.0.2-1
+  version: 52.0.0
+  origversion: 52.0.0-1
   status: newest
   summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
   licenses:
     - Apache-2.0
 - repo: msys2_clang64
   srcname: mingw-w64-wasmtime
-  binname: mingw-w64-clang-x86_64-libwasmtime
-  visiblename: mingw-w64-clang-x86_64-libwasmtime
-  version: 51.0.2
-  origversion: 51.0.2-1
+  binname: mingw-w64-clang-x86_64-wasmtime
+  visiblename: mingw-w64-clang-x86_64-wasmtime
+  version: 52.0.0
+  origversion: 52.0.0-1
   status: newest
-  summary: A fast and secure runtime for WebAssembly (mingw-w64) (C-API)
+  summary: A fast and secure runtime for WebAssembly (mingw-w64)
   licenses:
     - spdx:Apache-2.0
 - repo: msys2_clang64
   srcname: mingw-w64-wasmtime
-  binname: mingw-w64-clang-x86_64-wasmtime
-  visiblename: mingw-w64-clang-x86_64-wasmtime
-  version: 51.0.2
-  origversion: 51.0.2-1
+  binname: mingw-w64-clang-x86_64-libwasmtime
+  visiblename: mingw-w64-clang-x86_64-libwasmtime
+  version: 52.0.0
+  origversion: 52.0.0-1
   status: newest
-  summary: A fast and secure runtime for WebAssembly (mingw-w64)
+  summary: A fast and secure runtime for WebAssembly (mingw-w64) (C-API)
   licenses:
     - spdx:Apache-2.0
 - repo: msys2_clangarm64
   srcname: mingw-w64-wasmtime
   binname: mingw-w64-clang-aarch64-libwasmtime
   visiblename: mingw-w64-clang-aarch64-libwasmtime
-  version: 51.0.2
-  origversion: 51.0.2-1
+  version: 52.0.0
+  origversion: 52.0.0-1
   status: newest
   summary: A fast and secure runtime for WebAssembly (mingw-w64) (C-API)
   licenses:
@@ -345,8 +338,18 @@
   srcname: mingw-w64-wasmtime
   binname: mingw-w64-clang-aarch64-wasmtime
   visiblename: mingw-w64-clang-aarch64-wasmtime
-  version: 51.0.2
-  origversion: 51.0.2-1
+  version: 52.0.0
+  origversion: 52.0.0-1
+  status: newest
+  summary: A fast and secure runtime for WebAssembly (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0
+- repo: msys2_ucrt64
+  srcname: mingw-w64-wasmtime
+  binname: mingw-w64-ucrt-x86_64-wasmtime
+  visiblename: mingw-w64-ucrt-x86_64-wasmtime
+  version: 52.0.0
+  origversion: 52.0.0-1
   status: newest
   summary: A fast and secure runtime for WebAssembly (mingw-w64)
   licenses:
@@ -355,20 +358,10 @@
   srcname: mingw-w64-wasmtime
   binname: mingw-w64-ucrt-x86_64-libwasmtime
   visiblename: mingw-w64-ucrt-x86_64-libwasmtime
-  version: 51.0.2
-  origversion: 51.0.2-1
+  version: 52.0.0
+  origversion: 52.0.0-1
   status: newest
   summary: A fast and secure runtime for WebAssembly (mingw-w64) (C-API)
-  licenses:
-    - spdx:Apache-2.0
-- repo: msys2_ucrt64
-  srcname: mingw-w64-wasmtime
-  binname: mingw-w64-ucrt-x86_64-wasmtime
-  visiblename: mingw-w64-ucrt-x86_64-wasmtime
-  version: 51.0.2
-  origversion: 51.0.2-1
-  status: newest
-  summary: A fast and secure runtime for WebAssembly (mingw-w64)
   licenses:
     - spdx:Apache-2.0
 - repo: nix_stable_26_05
@@ -461,7 +454,7 @@
   subrepo: main
   binname: wasmtime
   visiblename: wasmtime
-  version: 51.0.2
+  version: 52.0.0
   origversion: null
   status: newest
   licenses:
@@ -470,7 +463,7 @@
   srcname: wasmtime
   binname: wasmtime
   visiblename: wasmtime
-  version: 51.0.2
+  version: 52.0.0
   origversion: null
   status: newest
   summary: A standalone runtime for WebAssembly
@@ -515,6 +508,19 @@
     - dr@jones.dk
   categories:
     - universe/misc
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: wasmtime
+  binname: wasmtime
+  visiblename: wasmtime
+  version: 51.0.2
+  origversion: 51.0.2_1
+  status: outdated
+  summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
+  maintainers:
+    - orphan@voidlinux.org
+  licenses:
+    - Apache-2.0
 - repo: wikidata
   srcname: Q119398768
   visiblename: Wasmtime
@@ -524,13 +530,6 @@
   summary: WebAssembly runtime
   licenses:
     - Apache License v2.0 with LLVM Exceptions
-- repo: conancenter
-  srcname: wasmtime
-  visiblename: wasmtime
-  version: 12.0.2
-  origversion: null
-  status: legacy
-  vulnerable: true
 - repo: alpine_3_24
   subrepo: community
   srcname: wasmtime
@@ -684,20 +683,12 @@
   origversion: null
   status: legacy
   vulnerable: true
-- repo: nix_stable_25_11
+- repo: conancenter
   srcname: wasmtime
   visiblename: wasmtime
-  version: 38.0.4
+  version: 12.0.2
   origversion: null
-  status: outdated
-  summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
-  maintainers:
-    - ereslibre@ereslibre.es
-    - mjbauer95@gmail.com
-    - hey@winston.sh
-  licenses:
-    - Apache-2.0
-    - LLVM-exception
+  status: legacy
   vulnerable: true
 - repo: conancenter
   srcname: wasmtime
@@ -705,6 +696,20 @@
   version: 9.0.1
   origversion: null
   status: legacy
+  vulnerable: true
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: rust-wasmtime
+  binnames:
+    - librust-cranelift-dev
+  visiblename: rust-wasmtime
+  version: 26.0.1
+  origversion: 26.0.1+dfsg-3
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - universe/misc
   vulnerable: true
 - repo: conancenter
   srcname: wasmtime
@@ -726,6 +731,20 @@
     - dr@jones.dk
   categories:
     - misc
+  vulnerable: true
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: rust-wasmtime
+  binnames:
+    - librust-cranelift-dev
+  visiblename: rust-wasmtime
+  version: 26.0.1
+  origversion: 26.0.1+dfsg-3
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - universe/misc
   vulnerable: true
 - repo: nix_stable_24_05
   srcname: wasmtime
@@ -765,6 +784,21 @@
     - mjbauer95@gmail.com
   licenses:
     - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: wasmtime
+  visiblename: wasmtime
+  version: 38.0.4
+  origversion: null
+  status: outdated
+  summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
+  maintainers:
+    - ereslibre@ereslibre.es
+    - mjbauer95@gmail.com
+    - hey@winston.sh
+  licenses:
+    - Apache-2.0
+    - LLVM-exception
   vulnerable: true
 - repo: parrot
   subrepo: parrot/main
@@ -836,34 +870,6 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: rust-wasmtime
-  binnames:
-    - librust-cranelift-dev
-  visiblename: rust-wasmtime
-  version: 26.0.1
-  origversion: 26.0.1+dfsg-3
-  status: outdated
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: rust-wasmtime
-  binnames:
-    - librust-cranelift-dev
-  visiblename: rust-wasmtime
-  version: 26.0.1
-  origversion: 26.0.1+dfsg-3
-  status: outdated
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - universe/misc
-  vulnerable: true
 - repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: rust-wasmtime
@@ -877,18 +883,4 @@
     - dr@jones.dk
   categories:
     - universe/misc
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: wasmtime
-  binname: wasmtime
-  visiblename: wasmtime
-  version: 0.25.0
-  origversion: 0.25.0_2
-  status: outdated
-  summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
-  maintainers:
-    - ifreund@ifreund.xyz
-  licenses:
-    - Apache-2.0
   vulnerable: true
