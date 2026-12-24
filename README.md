@@ -14,15 +14,15 @@ x install wasmtime
 
 ## Code insight
 
-Total: **827,655** lines of code across **5609** files in the top 5 languages.
+Total: **827,861** lines of code across **5609** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 665,640 | 39,521 | 69,467 | 2139 |
+| Rust | 665,835 | 39,533 | 69,491 | 2139 |
 | WebAssembly | 126,549 | 146,859 | 12,141 | 3245 |
 | Toml | 10,881 | 394 | 1,867 | 100 |
-| CppHeader | 6,073 | 2,512 | 1,700 | 64 |
-| Cpp | 5,628 | 313 | 1,036 | 61 |
+| CppHeader | 6,075 | 2,517 | 1,702 | 64 |
+| Cpp | 5,635 | 313 | 1,037 | 61 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `dev` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 39
 
 ## Popularity
 
-- **Stars**: 19,033 · **Forks**: 2,011 · **Open issues**: 3,938 · **Contributors**: 811
+- **Stars**: 19,035 · **Forks**: 2,012 · **Open issues**: 3,942 · **Contributors**: 811
 
 ## Totals (cumulative)
 
-- **Releases**: 253 · **Merged PRs**: 10764 · **Open PRs**: 102 · **Closed issues**: 3177 · **Open issues**: 761 · **Commits**: 18022
+- **Releases**: 253 · **Merged PRs**: 10770 · **Open PRs**: 98 · **Closed issues**: 3181 · **Open issues**: 761 · **Commits**: 18028
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 11 | 209 | 36 | 45 | 31 | 212 |
-| last60d | 2026-10-24 | 25 | 510 | 47 | 127 | 59 | 457 |
-| 90d | 2026-09-24 | 39 | 899 | 61 | 224 | 73 | 819 |
-| last180d | 2026-06-26 | 56 | 1350 | 68 | 359 | 107 | 1234 |
-| 360d | 2025-12-28 | 97 | 2476 | 79 | 586 | 160 | 2307 |
-| last720d | 2025-01-02 | 99 | 4118 | 83 | 1030 | 272 | 3729 |
+| 30d | 2026-11-24 | 11 | 212 | 32 | 46 | 32 | 218 |
+| last60d | 2026-10-25 | 25 | 515 | 42 | 130 | 58 | 463 |
+| 90d | 2026-09-25 | 36 | 895 | 57 | 226 | 73 | 825 |
+| last180d | 2026-06-27 | 56 | 1356 | 64 | 361 | 108 | 1240 |
+| 360d | 2025-12-29 | 97 | 2479 | 75 | 588 | 161 | 2313 |
+| last720d | 2025-01-03 | 99 | 4124 | 79 | 1033 | 273 | 3734 |
 
 ## Release assets
 
@@ -118,4 +118,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:05:40Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:02:33Z._
