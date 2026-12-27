@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 19,045 · **Forks**: 2,015 · **Open issues**: 3,949 · **Contributors**: 811
+- **Stars**: 19,053 · **Forks**: 2,016 · **Open issues**: 3,950 · **Contributors**: 811
 
 ## Totals (cumulative)
 
-- **Releases**: 253 · **Merged PRs**: 10770 · **Open PRs**: 99 · **Closed issues**: 3181 · **Open issues**: 768 · **Commits**: 18028
+- **Releases**: 253 · **Merged PRs**: 10770 · **Open PRs**: 99 · **Closed issues**: 3181 · **Open issues**: 769 · **Commits**: 18028
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 11 | 206 | 32 | 43 | 38 | 218 |
-| last60d | 2026-10-27 | 25 | 489 | 43 | 110 | 64 | 463 |
-| 90d | 2026-09-27 | 36 | 893 | 58 | 225 | 80 | 825 |
-| last180d | 2026-06-29 | 56 | 1346 | 65 | 353 | 114 | 1240 |
-| 360d | 2025-12-31 | 97 | 2476 | 76 | 588 | 168 | 2313 |
-| last720d | 2025-01-05 | 99 | 4122 | 80 | 1032 | 280 | 3734 |
+| 30d | 2026-11-27 | 11 | 205 | 32 | 43 | 39 | 165 |
+| last60d | 2026-10-28 | 25 | 480 | 41 | 109 | 65 | 401 |
+| 90d | 2026-09-28 | 36 | 884 | 58 | 223 | 81 | 778 |
+| last180d | 2026-06-30 | 56 | 1337 | 65 | 351 | 114 | 1196 |
+| 360d | 2026-01-01 | 97 | 2473 | 76 | 588 | 169 | 2271 |
+| last720d | 2025-01-06 | 99 | 4115 | 80 | 1029 | 276 | 3732 |
 
 ## Release assets
 
@@ -118,4 +118,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:47:02Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:41:40Z._
