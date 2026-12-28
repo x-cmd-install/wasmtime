@@ -24,16 +24,6 @@ x install wasmtime
 | CppHeader | 6,075 | 2,517 | 1,702 | 64 |
 | Cpp | 5,635 | 313 | 1,037 | 61 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **7.1 / 10**
-
-评分最低的几项:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/bytecodealliance/wasmtime>
@@ -48,22 +38,22 @@ x install wasmtime
 
 ## 流行度
 
-- **Star**: 19,053 · **Fork**: 2,016 · **开放 issue**: 3,950 · **贡献者**: 811
+- **Star**: 19,058 · **Fork**: 2,016 · **开放 issue**: 3,952 · **贡献者**: 811
 
 ## 累计统计
 
-- **发布数**: 253 · **已合并 PR**: 10770 · **开放 PR**: 99 · **已关闭 issue**: 3181 · **开放 issue**: 769 · **提交数**: 18028
+- **发布数**: 253 · **已合并 PR**: 10770 · **开放 PR**: 99 · **已关闭 issue**: 3181 · **开放 issue**: 771 · **提交数**: 18028
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 11 | 205 | 32 | 43 | 39 | 165 |
-| last60d | 2026-10-28 | 25 | 480 | 41 | 109 | 65 | 401 |
-| 90d | 2026-09-28 | 36 | 884 | 58 | 223 | 81 | 778 |
-| last180d | 2026-06-30 | 56 | 1337 | 65 | 351 | 114 | 1196 |
-| 360d | 2026-01-01 | 97 | 2473 | 76 | 588 | 169 | 2271 |
-| last720d | 2025-01-06 | 99 | 4115 | 80 | 1029 | 276 | 3732 |
+| 30d | 2026-11-28 | 11 | 204 | 32 | 41 | 41 | 165 |
+| last60d | 2026-10-29 | 25 | 458 | 41 | 109 | 64 | 401 |
+| 90d | 2026-09-29 | 36 | 880 | 58 | 223 | 83 | 778 |
+| last180d | 2026-07-01 | 56 | 1324 | 65 | 346 | 115 | 1196 |
+| 360d | 2026-01-02 | 97 | 2473 | 76 | 588 | 170 | 2271 |
+| last720d | 2025-01-07 | 99 | 4111 | 80 | 1029 | 277 | 3725 |
 
 ## Release 资产
 
@@ -118,4 +108,4 @@ wasmtime 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:41:41Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:14:36Z._

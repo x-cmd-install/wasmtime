@@ -24,16 +24,6 @@ Total: **827,861** lines of code across **5609** files in the top 5 languages.
 | CppHeader | 6,075 | 2,517 | 1,702 | 64 |
 | Cpp | 5,635 | 313 | 1,037 | 61 |
 
-## OpenSSF Scorecard
-
-Overall score: **7.1 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
-
 ## Source
 
 - **Upstream**: <https://github.com/bytecodealliance/wasmtime>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 19,053 · **Forks**: 2,016 · **Open issues**: 3,950 · **Contributors**: 811
+- **Stars**: 19,058 · **Forks**: 2,016 · **Open issues**: 3,952 · **Contributors**: 811
 
 ## Totals (cumulative)
 
-- **Releases**: 253 · **Merged PRs**: 10770 · **Open PRs**: 99 · **Closed issues**: 3181 · **Open issues**: 769 · **Commits**: 18028
+- **Releases**: 253 · **Merged PRs**: 10770 · **Open PRs**: 99 · **Closed issues**: 3181 · **Open issues**: 771 · **Commits**: 18028
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 11 | 205 | 32 | 43 | 39 | 165 |
-| last60d | 2026-10-28 | 25 | 480 | 41 | 109 | 65 | 401 |
-| 90d | 2026-09-28 | 36 | 884 | 58 | 223 | 81 | 778 |
-| last180d | 2026-06-30 | 56 | 1337 | 65 | 351 | 114 | 1196 |
-| 360d | 2026-01-01 | 97 | 2473 | 76 | 588 | 169 | 2271 |
-| last720d | 2025-01-06 | 99 | 4115 | 80 | 1029 | 276 | 3732 |
+| 30d | 2026-11-28 | 11 | 204 | 32 | 41 | 41 | 165 |
+| last60d | 2026-10-29 | 25 | 458 | 41 | 109 | 64 | 401 |
+| 90d | 2026-09-29 | 36 | 880 | 58 | 223 | 83 | 778 |
+| last180d | 2026-07-01 | 56 | 1324 | 65 | 346 | 115 | 1196 |
+| 360d | 2026-01-02 | 97 | 2473 | 76 | 588 | 170 | 2271 |
+| last720d | 2025-01-07 | 99 | 4111 | 80 | 1029 | 277 | 3725 |
 
 ## Release assets
 
@@ -118,4 +108,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:41:40Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:14:35Z._
