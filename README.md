@@ -24,16 +24,6 @@ Total: **829,881** lines of code across **5609** files in the top 5 languages.
 | CppHeader | 6,075 | 2,517 | 1,702 | 64 |
 | Cpp | 5,635 | 313 | 1,037 | 61 |
 
-## OpenSSF Scorecard
-
-Overall score: **7.1 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
-
 ## Source
 
 - **Upstream**: <https://github.com/bytecodealliance/wasmtime>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 19,063 · **Forks**: 2,017 · **Open issues**: 3,957 · **Contributors**: 811
+- **Stars**: 19,065 · **Forks**: 2,020 · **Open issues**: 3,959 · **Contributors**: 811
 
 ## Totals (cumulative)
 
-- **Releases**: 253 · **Merged PRs**: 10771 · **Open PRs**: 101 · **Closed issues**: 3182 · **Open issues**: 775 · **Commits**: 18029
+- **Releases**: 253 · **Merged PRs**: 10771 · **Open PRs**: 102 · **Closed issues**: 3182 · **Open issues**: 777 · **Commits**: 18029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 11 | 204 | 34 | 41 | 45 | 166 |
-| last60d | 2026-10-30 | 21 | 445 | 42 | 108 | 68 | 402 |
-| 90d | 2026-09-30 | 36 | 875 | 60 | 221 | 87 | 779 |
-| last180d | 2026-07-02 | 56 | 1319 | 67 | 346 | 117 | 1197 |
-| 360d | 2026-01-03 | 97 | 2473 | 78 | 589 | 174 | 2272 |
-| last720d | 2025-01-08 | 99 | 4105 | 82 | 1029 | 281 | 3721 |
+| 30d | 2026-11-30 | 11 | 197 | 35 | 36 | 46 | 166 |
+| last60d | 2026-10-31 | 21 | 443 | 43 | 108 | 70 | 402 |
+| 90d | 2026-10-01 | 36 | 872 | 59 | 220 | 89 | 779 |
+| last180d | 2026-07-03 | 56 | 1317 | 68 | 345 | 119 | 1197 |
+| 360d | 2026-01-04 | 97 | 2473 | 79 | 589 | 176 | 2272 |
+| last720d | 2025-01-09 | 99 | 4089 | 83 | 1028 | 283 | 3716 |
 
 ## Release assets
 
@@ -109,23 +99,6 @@ Lowest-scoring checks:
 | [wasmtime-v52.0.1-x86_64-windows.msi](https://github.com/bytecodealliance/wasmtime/releases/download/v52.0.1/wasmtime-v52.0.1-x86_64-windows.msi) | 12.3 MiB | `native/win/x64` |
 | [wasmtime-v52.0.1-x86_64-windows.zip](https://github.com/bytecodealliance/wasmtime/releases/download/v52.0.1/wasmtime-v52.0.1-x86_64-windows.zip) | 11.8 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **79** distros on [repology.org](https://repology.org/project/wasmtime). **16** are ✅ on the latest upstream release, **47** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `36.0.24` | ⚠️ outdated |
-| Debian 14 | `36.0.24` | ⚠️ outdated |
-| Debian 13 | `26.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `36.0.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `16.0.0` | ⚠️ outdated |
-| Arch | `52.0.1` | ✅ latest |
-| Homebrew | `52.0.1` | ✅ latest |
-| Nix unstable | `51.0.1` | ⚠️ outdated |
-| Void | `51.0.2` | ⚠️ outdated |
-| Alpine edge | `50.0.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wasmtime` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -135,4 +108,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:08:00Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:12:44Z._
