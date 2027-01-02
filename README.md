@@ -38,22 +38,22 @@ Total: **829,881** lines of code across **5609** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 19,076 · **Forks**: 2,022 · **Open issues**: 3,961 · **Contributors**: 811
+- **Stars**: 19,080 · **Forks**: 2,024 · **Open issues**: 3,963 · **Contributors**: 811
 
 ## Totals (cumulative)
 
-- **Releases**: 253 · **Merged PRs**: 10771 · **Open PRs**: 103 · **Closed issues**: 3182 · **Open issues**: 779 · **Commits**: 18029
+- **Releases**: 253 · **Merged PRs**: 10771 · **Open PRs**: 103 · **Closed issues**: 3182 · **Open issues**: 781 · **Commits**: 18029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 11 | 166 | 33 | 32 | 44 | 166 |
-| last60d | 2026-11-02 | 21 | 424 | 44 | 105 | 72 | 402 |
-| 90d | 2026-10-03 | 33 | 829 | 59 | 214 | 90 | 779 |
-| last180d | 2026-07-05 | 56 | 1314 | 68 | 344 | 121 | 1197 |
-| 360d | 2026-01-06 | 97 | 2465 | 80 | 588 | 177 | 2272 |
-| last720d | 2025-01-11 | 99 | 4080 | 84 | 1026 | 285 | 3698 |
+| 30d | 2026-12-03 | 11 | 156 | 33 | 29 | 43 | 166 |
+| last60d | 2026-11-03 | 21 | 417 | 44 | 102 | 74 | 402 |
+| 90d | 2026-10-04 | 33 | 824 | 59 | 212 | 91 | 779 |
+| last180d | 2026-07-06 | 56 | 1302 | 68 | 344 | 123 | 1197 |
+| 360d | 2026-01-07 | 97 | 2436 | 80 | 586 | 179 | 2272 |
+| last720d | 2025-01-12 | 99 | 4078 | 84 | 1026 | 287 | 3697 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for wasmtime lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:44:59Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:09:01Z._
